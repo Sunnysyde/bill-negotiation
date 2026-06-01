@@ -1,4 +1,4 @@
 interface:
   display_name: "Bill Negotiation"
-  short_description: "Draft retention and renewal negotiation replies"
-  default_prompt: "Use $bill-negotiation to help negotiate a renewal or bill and draft concise replies."
+  short_description: "Draft friendly renewal and bill negotiation replies"
+  default_prompt: "Use $bill-negotiation to help negotiate a renewal or bill with friendly, concise replies."
